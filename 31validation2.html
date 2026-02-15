@@ -1,0 +1,25 @@
+validation2.html html body > script
+<html>
+
+<head>
+    <title> My Website </title>
+</head>
+
+<body>
+    <p> Enter a number and click on ok</p>
+    <input id="id" type="number" min="18" max="78" required>
+    <button onclick="myfunction()"> OK </button>
+    <p id="result"></p>
+    <script>
+        function myfunction() {
+            var check = document.getElementById("id")
+            if (!check.checkValidity()) {
+                document.getElementById("result").innerHTML = check.validationMessage
+            } else {
+                document.getElementById("result").innerHTML = "Input Ok"
+            }
+        }
+    </script>
+</body>
+
+</html>
